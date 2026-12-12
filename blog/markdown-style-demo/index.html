@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><link rel="icon" type="image/x-icon" href="/favicon.ico"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="A reference post showing every markdown element the blog supports."><link rel="canonical" href="https://mihaelsegulja.github.io/blog/markdown-style-demo/"><title>Markdown style demo | Mihael Šegulja</title><script>(function(){const themeIds = ["hacker","solarized-dark","solarized-light","gruvbox-dark","gruvbox-light","kanagawa-wave","one-dark","monokai"];
+
+      document.documentElement.classList.toggle(
+        'typing-enabled',
+        !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      );
+      try {
+        const theme = localStorage.getItem("theme");
+        if (themeIds.includes(theme)) {
+          document.documentElement.classList.add(`theme-${theme}`);
+          document.documentElement.dataset.theme = theme;
+        }
+      } catch {
+        /* Use the default theme when storage is unavailable. */
+      }
+    })();</script><link rel="stylesheet" href="/_astro/Layout.DY09adue.css"></head><body><a class="skip-link" href="#content">Skip to content</a><div id="root"><header class="site-header"><details class="site-navigation" open><summary class="hamburger" aria-label="Navigation">&gt;&gt;</summary><nav aria-label="Main navigation"><a class="cli-link" href="/">home</a><a class="cli-link" href="/projects">projects</a><a class="cli-link" href="/blog">blog</a><a class="cli-link" href="/contact" data-contact-open>contact</a><label class="theme-control">theme: <select id="theme" aria-label="Color theme"><option value="hacker">Hacker</option><option value="solarized-dark">Solarized Dark</option><option value="solarized-light">Solarized Light</option><option value="gruvbox-dark">Gruvbox Dark</option><option value="gruvbox-light">Gruvbox Light</option><option value="kanagawa-wave">Kanagawa Wave</option><option value="one-dark">One Dark</option><option value="monokai">Monokai</option></select></label></nav></details></header><script type="module">var e=[{id:`hacker`,name:`Hacker`},{id:`solarized-dark`,name:`Solarized Dark`},{id:`solarized-light`,name:`Solarized Light`},{id:`gruvbox-dark`,name:`Gruvbox Dark`},{id:`gruvbox-light`,name:`Gruvbox Light`},{id:`kanagawa-wave`,name:`Kanagawa Wave`},{id:`one-dark`,name:`One Dark`},{id:`monokai`,name:`Monokai`}],t=document.querySelector(`.site-navigation`),n=window.matchMedia(`(max-width: 600px)`);t&&(t.open=!n.matches),n.addEventListener(`change`,()=>{t&&(t.open=!n.matches)});var r=document.querySelector(`#theme`);r&&(r.value=document.documentElement.dataset.theme||`hacker`,r.addEventListener(`change`,()=>{document.documentElement.classList.remove(...e.map(e=>`theme-${e.id}`)),document.documentElement.classList.add(`theme-${r.value}`),document.documentElement.dataset.theme=r.value;try{localStorage.setItem(`theme`,r.value)}catch{}}));</script><main id="content"><article class="blog-article"><a class="cli-link" href="/blog">&lt;- blog</a><h1>Markdown style demo</h1><time datetime="2026-12-05T00:00:00.000Z">2026-12-05</time><h1 id="heading-1">Heading 1</h1>
+<h2 id="heading-2">Heading 2</h2>
+<h3 id="heading-3">Heading 3</h3>
+<h4 id="heading-4">Heading 4</h4>
+<h5 id="heading-5">Heading 5</h5>
+<h6 id="heading-6">Heading 6</h6>
+<h2 id="text">Text</h2>
+<p>A paragraph with <strong>bold</strong>, <em>italic</em>, <em><strong>bold italic</strong></em>, <del>strikethrough</del>, <code>inline code</code>, and a <a href="https://example.com">link</a>.</p>
+<p>Autolink: <a href="https://example.com">https://example.com</a></p>
+<h2 id="blockquote">Blockquote</h2>
+<blockquote>
+<p>A blockquote.
+It can span multiple lines.</p>
+<p>And even multiple paragraphs.</p>
+</blockquote>
+<h2 id="lists">Lists</h2>
+<p>Unordered:</p>
+<ul>
+<li>item one</li>
+<li>item two
+<ul>
+<li>nested item</li>
+<li>another nested item</li>
+</ul>
+</li>
+<li>item three</li>
+</ul>
+<p>Ordered:</p>
+<ol>
+<li>first</li>
+<li>second</li>
+<li>third</li>
+</ol>
+<p>Task list:</p>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" checked disabled> done task</li>
+<li class="task-list-item"><input type="checkbox" disabled> todo task</li>
+</ul>
+<h2 id="table">Table</h2>
+<table>
+<thead>
+<tr>
+<th>Column A</th>
+<th>Column B</th>
+<th>Column C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one</td>
+<td>two</td>
+<td>three</td>
+</tr>
+<tr>
+<td>four</td>
+<td>five</td>
+<td>six</td>
+</tr>
+</tbody>
+</table>
+<h2 id="code">Code</h2>
+<p>Inline code: <code>sudo zypper in neovim</code></p>
+<p>Code block:</p>
+<pre class="astro-code css-variables" style="background-color:var(--astro-code-background);color:var(--astro-code-foreground); overflow-x: auto;" tabindex="0" data-language="ts"><code><span class="line"><span style="color:var(--astro-code-token-comment)">// some function</span></span>
+<span class="line"><span style="color:var(--astro-code-token-keyword)">function</span><span style="color:var(--astro-code-token-function)"> greet</span><span style="color:var(--astro-code-foreground)">(name</span><span style="color:var(--astro-code-token-keyword)">:</span><span style="color:var(--astro-code-token-constant)"> string</span><span style="color:var(--astro-code-foreground)">)</span><span style="color:var(--astro-code-token-keyword)">:</span><span style="color:var(--astro-code-token-constant)"> string</span><span style="color:var(--astro-code-foreground)"> {</span></span>
+<span class="line"><span style="color:var(--astro-code-token-keyword)">  return</span><span style="color:var(--astro-code-token-string-expression)"> `hello, </span><span style="color:var(--astro-code-token-keyword)">${</span><span style="color:var(--astro-code-foreground)">name</span><span style="color:var(--astro-code-token-keyword)">}</span><span style="color:var(--astro-code-token-string-expression)">`</span><span style="color:var(--astro-code-foreground)">;</span></span>
+<span class="line"><span style="color:var(--astro-code-foreground)">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--astro-code-token-constant)">console</span><span style="color:var(--astro-code-token-function)">.log</span><span style="color:var(--astro-code-foreground)">(</span><span style="color:var(--astro-code-token-function)">greet</span><span style="color:var(--astro-code-foreground)">(</span><span style="color:var(--astro-code-token-string-expression)">"name"</span><span style="color:var(--astro-code-foreground)">));</span></span></code></pre>
+<h2 id="horizontal-rule">Horizontal rule</h2>
+<hr>
+<h2 id="image">Image</h2>
+<p><img src="/favicon.ico" alt="favicon"></p>
+</article></main><footer><div class="footer-links"><a class="cli-link" href="https://github.com/mihaelsegulja" target="_blank" rel="noopener noreferrer">github</a><a class="cli-link" href="https://linkedin.com/in/mihael-segulja" target="_blank" rel="noopener noreferrer">linkedin</a><a class="cli-link" href="mailto:mihael.segulja.dev@gmail.com">email</a><a class="cli-link" href="https://github.com/mihaelsegulja/mihaelsegulja.github.io" target="_blank" rel="noopener noreferrer">source</a></div><div class="footer-text">Mihael Šegulja | Personal Website - Built with Astro</div></footer><dialog id="contact-window" class="contact-window" aria-labelledby="contact-title"><div class="contact-titlebar"><h2 id="contact-title">Contact</h2><form method="dialog"><button autofocus aria-label="Close contact window">X</button></form></div><div class="contact-content"><div>{</div><div class="contact-entry"><span>"email":</span> "<a class="text-link" href="mailto:mihael.segulja.dev@gmail.com">mihael.segulja.dev@gmail.com</a>",</div><div class="contact-entry"><span>"github":</span> "<a class="text-link" href="https://github.com/mihaelsegulja" target="_blank" rel="noopener noreferrer">mihaelsegulja</a>",</div><div class="contact-entry"><span>"linkedin":</span> "<a class="text-link" href="https://linkedin.com/in/mihael-segulja" target="_blank" rel="noopener noreferrer">in/mihael-segulja</a>"</div><div>}</div></div></dialog><script type="module">var e=document.querySelector(`#contact-window`);document.querySelectorAll(`[data-contact-open]`).forEach(t=>{t.addEventListener(`click`,t=>{!e||t.ctrlKey||t.metaKey||t.shiftKey||t.altKey||(t.preventDefault(),e.showModal())})}),e?.addEventListener(`click`,t=>{let n=e.getBoundingClientRect();t.target===e&&(t.clientX<n.left||t.clientX>n.right||t.clientY<n.top||t.clientY>n.bottom)&&e.close()});</script></div></body></html>
