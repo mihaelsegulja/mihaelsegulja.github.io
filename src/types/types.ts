@@ -7,7 +7,6 @@ export interface ProjectProps {
   name: string;
   description: string;
   tech: string[];
-  type: string;
   media?: string[];
   links: ProjectLink[];
 }

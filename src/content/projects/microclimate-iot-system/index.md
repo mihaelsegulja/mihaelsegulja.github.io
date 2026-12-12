@@ -3,7 +3,6 @@ order: 0
 name: "Microclimate IoT System"
 description: "An IoT system for monitoring indoor temperature, humidity, pressure, CO₂, and air quality in real time."
 tech: ["C++", "ESP32", "ASP.NET Core", "Angular", "SQL Server", "RabbitMQ", "MQTT", "SignalR"]
-type: "College Final Project"
 links: [{"label":"source code","url":"https://github.com/mihaelsegulja/microclimate-iot-system"}]
 media: ["/src/content/projects/microclimate-iot-system/media/microclimate00.png","/src/content/projects/microclimate-iot-system/media/microclimate01.png","/src/content/projects/microclimate-iot-system/media/microclimate02.png","/src/content/projects/microclimate-iot-system/media/microclimate03.png","/src/content/projects/microclimate-iot-system/media/microclimate04.png","/src/content/projects/microclimate-iot-system/media/microclimate05.png","/src/content/projects/microclimate-iot-system/media/microclimate06.png","/src/content/projects/microclimate-iot-system/media/microclimate07.png","/src/content/projects/microclimate-iot-system/media/microclimate08.png","/src/content/projects/microclimate-iot-system/media/microclimate09.png","/src/content/projects/microclimate-iot-system/media/microclimate10.png","/src/content/projects/microclimate-iot-system/media/microclimate11.png"]
 ---

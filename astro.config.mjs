@@ -5,4 +5,9 @@ export default defineConfig({
   site: 'https://mihaelsegulja.github.io',
   output: 'static',
   integrations: [sitemap()],
+  markdown: {
+    shikiConfig: {
+      theme: 'css-variables',
+    },
+  },
 });

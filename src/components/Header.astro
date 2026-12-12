@@ -11,13 +11,13 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
         ["home", "projects", "blog"].map((name) => {
           const href = name === "home" ? "/" : `/${name}`;
           return (
-            <a href={href} aria-current={path === href ? "page" : undefined}>
+            <a class="cli-link" href={href} aria-current={path === href ? "page" : undefined}>
               {name}
             </a>
           );
         })
       }
-      <a href="/contact" data-contact-open>contact</a>
+      <a class="cli-link" href="/contact" data-contact-open>contact</a>
       <label class="theme-control"
         >theme: <select id="theme" aria-label="Color theme">
           {

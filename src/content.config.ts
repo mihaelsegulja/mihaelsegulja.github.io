@@ -9,7 +9,6 @@ const blog = defineCollection({
       title: z.string(),
       description: z.string(),
       pubDate: z.coerce.date(),
-      draft: z.boolean().default(false),
       cover: image().optional(),
       coverAlt: z.string().optional(),
     }),
@@ -21,9 +20,8 @@ const projects = defineCollection({
     name: z.string(),
     description: z.string(),
     order: z.number(),
-    type: z.string(),
     tech: z.array(z.string()),
-    links: z.array(z.object({ label: z.string(), url: z.string().url() })),
+    links: z.array(z.object({ label: z.string(), url: z.url() })),
     media: z.array(z.string()).default([]),
   }),
 });

@@ -17,14 +17,29 @@ const { Content } = await render(project.entry);
 <Layout title={project.name} description={project.description}>
   <Command text={`cat projects/${project.slug}`} />
   <article class="content-container project-page">
-    <a href="/projects">[{'<-'} all projects]</a>
-    <header>
+    <a class="cli-link" href="/projects">{'<-'} all projects</a>
+    <header class="project-meta">
       <h1>{project.name}</h1>
-      <p>{project.type}</p>
-      <div class="project-tech">{project.tech.join(" * ")}</div>
-      <div class="project-links">
-        {project.links.map((link) => <a href={link.url} target="_blank" rel="noopener noreferrer">[{link.label} {'->'}]</a>)}
-      </div>
+      <dl class="project-meta-rows">
+        <div class="project-meta-row">
+          <dt>tech</dt>
+          <dd>
+            <div class="techstack-grid">
+              {project.tech.map((tech) => <span class="techstack-item">{tech}</span>)}
+            </div>
+          </dd>
+        </div>
+        {
+          project.links.length > 0 && (
+            <div class="project-meta-row">
+              <dt>links</dt>
+              <dd class="project-links">
+                {project.links.map((link) => <a class="cli-link" href={link.url} target="_blank" rel="noopener noreferrer">{link.label} {'->'}</a>)}
+              </dd>
+            </div>
+          )
+        }
+      </dl>
     </header>
     <div class="project-body"><Content /></div>
     <ProjectMedia media={project.media} name={project.name} />

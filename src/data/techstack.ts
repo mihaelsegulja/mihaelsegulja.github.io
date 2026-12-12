@@ -22,5 +22,6 @@ export const techstack: TechStackProps[] = [
   { name: "VS Code", icon: "nf nf-dev-vscode" },
   { name: "Visual Studio", icon: "nf nf-dev-visualstudio" },
   { name: "Rider", icon: "nf nf-dev-rider" },
+  { name: "DataGrip", icon: "nf nf-dev-datagrip" },
   { name: "PlatformIO", icon: "nf nf-seti-platformio" },
 ];
