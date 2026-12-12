@@ -21,6 +21,6 @@ const { Content } = await render(post);
         <Image src={post.data.cover} alt={post.data.coverAlt || ""} />
       )
     }
-    <Content />
+    <div class="blog-body"><Content /></div>
   </article></Layout
 >

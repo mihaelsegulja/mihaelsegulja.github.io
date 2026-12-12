@@ -241,12 +241,16 @@ a:active {
   content: "]";
 }
 
-.text-link {
+.text-link,
+.blog-body a,
+.project-body a {
   color: var(--accent);
   text-decoration: underline;
 }
 
-.text-link:hover {
+.text-link:hover,
+.blog-body a:hover,
+.project-body a:hover {
   color: var(--accent-dark);
 }
 
